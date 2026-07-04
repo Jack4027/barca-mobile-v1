@@ -1,0 +1,40 @@
+import { PartnerPlan } from "@/types/partner";
+
+export const partnerPlans: PartnerPlan[] = [
+  {
+    id: "barca-essential",
+    name: "Barça Essential",
+    description: "Everything a fan needs to stay connected on match day and beyond.",
+    priceEUR: 19,
+    dataGB: 10,
+    calls: "Unlimited",
+    texts: "Unlimited",
+    roaming: false,
+    matchDayPerk: "Live match notifications and score alerts",
+    recommended: false,
+  },
+  {
+    id: "barca-connected",
+    name: "Barça Connected",
+    description: "More data and EU roaming for fans who follow the team wherever they go.",
+    priceEUR: 29,
+    dataGB: 30,
+    calls: "Unlimited",
+    texts: "Unlimited",
+    roaming: true,
+    matchDayPerk: "Priority access to match day content and highlights",
+    recommended: true,
+  },
+  {
+    id: "barca-premium",
+    name: "Barça Premium",
+    description: "The ultimate plan for the most committed culés, with unlimited data worldwide.",
+    priceEUR: 45,
+    dataGB: 100,
+    calls: "Unlimited",
+    texts: "Unlimited",
+    roaming: true,
+    matchDayPerk: "Unlimited streaming data during all FC Barcelona matches worldwide",
+    recommended: false,
+  },
+];
